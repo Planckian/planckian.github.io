@@ -114,12 +114,13 @@ existing demo (self-contained interactive pages).
 
 ## The internal pages
 
-Two pages hold unannounced work:
+Three pages hold unannounced work:
 
 - **`lab/upcoming.html`** — notes on architectures that are not public yet.
 - **`lab/viper.html`** — the whole Viper demo: markup, styles and simulation.
+- **`lab/viper3_beta_sealed.html`** — the next iteration of that demo, in beta.
 
-Both are AES-256-CBC ciphertext with an HMAC-SHA256 tag over the ciphertext; both keys are
+All are AES-256-CBC ciphertext with an HMAC-SHA256 tag over the ciphertext; both keys are
 derived from the passphrase with PBKDF2-SHA256 over 250 000 iterations. The browser decrypts
 them client-side.
 
@@ -127,11 +128,12 @@ them client-side.
 the public games hub as card 05, so anyone can see that it exists and unlock it with the
 passphrase. Only its **content** is sealed, not its name.
 
-> **Passphrase: `(removed)`** — the same one for both pages.
+> **The passphrase is not written here, because this repository is public.** Ask Francesco for it.
+> One passphrase opens all three pages. Never commit it.
 
 ### Changing the passphrase, or editing the content
 
-`lab/seal.html` does one page at a time, so changing the passphrase means doing this twice.
+`lab/seal.html` does one page at a time, so changing the passphrase means doing this once per sealed page.
 
 1. Open `lab/seal.html` in a browser — double-click it, no server needed.
 2. Get the current plaintext: open the sealed page, unlock it, and use **View Source** (or
