@@ -25,7 +25,7 @@
     display:inline-flex;align-items:center}
   .iconbtn:hover{color:var(--txt);border-color:var(--brand)}
   .iconbtn.pap{border-color:var(--brand);color:var(--brand);font-weight:700}
-  .iconbtn.pap:hover{background:rgba(247,64,58,.12)}
+  .iconbtn.pap:hover{background:var(--soft)}
 
   .hero{flex:none;text-align:center;padding:0 4vw}
   h1{font-family:"Space Grotesk",sans-serif;font-weight:600;letter-spacing:-.02em;
@@ -38,7 +38,7 @@
   .branch{position:relative;display:flex;flex-direction:column;gap:1.8vmin;
     background:var(--bg2);border:1px solid var(--line);border-radius:2.2vmin;padding:2.6vmin 3vmin;
     transition:transform .2s,border-color .2s,background .2s;cursor:pointer}
-  .branch:hover,.branch:focus-visible{border-color:var(--brand);background:#1a1d2c;transform:translateY(-4px);outline:none}
+  .branch:hover,.branch:focus-visible{border-color:var(--brand);background:var(--hover);transform:translateY(-4px);outline:none}
   .branch:active{transform:translateY(-2px) scale(.995)}
   .branch .art{background:#0f111a;border:1px solid var(--line);border-radius:1.6vmin;padding:1.6vmin;flex:none}
   .branch .art svg{display:block;width:100%;height:auto;max-height:clamp(78px,14vh,148px)}
@@ -54,7 +54,7 @@
     color:var(--brand);font-size:clamp(14px,2.2vmin,26px);margin-top:auto}
   .enter .arrow{display:inline-block;animation:nudge 1.8s ease-in-out infinite}
   @keyframes nudge{0%,100%{transform:translateX(0)}50%{transform:translateX(6px)}}
-  .count{font-family:"JetBrains Mono",monospace;font-size:max(9px,1.3vmin);color:#5b607a;margin-top:.8vmin}
+  .count{font-family:"JetBrains Mono",monospace;font-size:max(9px,1.3vmin);color:var(--faint);margin-top:.8vmin}
 
   .compare{flex:none;background:var(--bg2);border:1px solid var(--line);border-radius:2vmin;padding:1.8vmin 2.4vmin;
     display:grid;grid-template-columns:auto 1fr 1fr;gap:.6vmin 2.4vmin;align-items:baseline}
@@ -62,9 +62,9 @@
   .compare .h{font-family:"JetBrains Mono",monospace;font-size:max(9px,1.25vmin);letter-spacing:.18em;
     text-transform:uppercase;color:var(--dim);padding-bottom:.8vmin;border-bottom:1px solid var(--line);margin-bottom:.6vmin}
   .compare .h.a{color:var(--blue)} .compare .h.b{color:var(--gold)}
-  .compare .k{font-family:"JetBrains Mono",monospace;font-size:max(9px,1.3vmin);color:#5b607a;white-space:nowrap}
-  .compare .v{font-size:clamp(11px,1.55vmin,16px);color:#dcdfe9;line-height:1.5}
-  .compare .v b{color:#fff;font-weight:600}
+  .compare .k{font-family:"JetBrains Mono",monospace;font-size:max(9px,1.3vmin);color:var(--faint);white-space:nowrap}
+  .compare .v{font-size:clamp(11px,1.55vmin,16px);color:var(--body);line-height:1.5}
+  .compare .v b{color:var(--strong);font-weight:600}
 
   .spin{animation:spin 14s linear infinite;transform-origin:75px 52px}
   @keyframes spin{to{transform:rotate(360deg)}}
@@ -72,6 +72,8 @@
   @keyframes pl{0%,100%{opacity:.25}50%{opacity:1}}
   @media(prefers-reduced-motion:reduce){*{animation:none!important}}
 </style>
+<link rel="stylesheet" href="assets/theme.css">
+<script src="assets/theme.js"></script>
 </head>
 <body>
 <div class="page">
