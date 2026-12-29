@@ -1,17 +1,17 @@
-# planckian.github.io
+# planckian-qc.global
 
-> ### This is the GitHub repo, not the company website.
+> ### This is Planckian's research and software website, not the company website.
 >
 > | | |
 > |---|---|
-> | **This repo** | <https://planckianq.github.io/> — open-source software, papers and interactive demos |
+> | **This site** | <https://planckian-qc.global> — open-source software, papers and interactive demos |
 > | **Company website** | <https://planckian.co> — a separate site, maintained separately |
 >
 > They are two different properties. Company and product marketing belongs on **planckian.co**;
-> this repo is the engineering and research face of **Planckian srl**. Every page here links back
+> this site is the engineering and research face of **Planckian srl**. Every page here links back
 > to planckian.co, and says so in a strip under the header.
 
-A static GitHub Pages site: no build step, no dependencies, no framework. Every `.html` file at
+A static site: no build step, no dependencies, no framework. Every `.html` file at
 the root is a URL.
 
 ---
